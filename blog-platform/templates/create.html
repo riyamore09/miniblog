@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create New Post - My Blog Platform</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background-color: #f8f9fa;
+        }
+        .create-header { 
+            background: linear-gradient(135deg, #28a745 0%, #20c997 100%); 
+            color: white; 
+            padding: 3rem 0; 
+            margin-bottom: 2rem;
+        }
+        .form-container { 
+            max-width: 800px; 
+            margin: 0 auto; 
+        }
+        .btn-publish { 
+            background: linear-gradient(45deg, #28a745, #20c997); 
+            border: none;
+            padding: 12px 40px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            border-radius: 50px;
+        }
+        .btn-publish:hover { 
+            background: linear-gradient(45deg, #218838, #1aa085); 
+            transform: translateY(-2px);
+        }
+        .form-control:focus { 
+            border-color: #20c997; 
+            box-shadow: 0 0 0 0.2rem rgba(32, 201, 151, 0.25); 
+        }
+        .form-card {
+            border: none;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        .form-label {
+            color: #2c3e50;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        .form-control, .form-control:focus {
+            border-radius: 10px;
+            border: 2px solid #e9ecef;
+            padding: 12px 16px;
+        }
+        .form-control:focus {
+            border-color: #20c997;
+        }
+        .form-text {
+            color: #6c757d;
+            font-size: 0.9em;
+        }
+        .tips-card {
+            background: linear-gradient(135deg, #e3f2fd 0%, #f3e5f5 100%);
+            border: none;
+            border-radius: 15px;
+        }
+        footer {
+            background: #2c3e50;
+            color: white;
+            margin-top: 4rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <div class="create-header">
+        <div class="container">
+            <h2 class="text-center mb-3 display-5 fw-bold">✍️ Create a New Blog Post</h2>
+            <p class="text-center lead">Share your thoughts and ideas with the world</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="form-container">
+            <div class="card form-card">
+                <div class="card-body p-5">
+                    <form method="POST">
+                        <!-- Title Field -->
+                        <div class="mb-4">
+                            <label for="title" class="form-label">
+                                📝 Title <span class="text-danger">*</span>
+                            </label>
+                            <input type="text" 
+                                   name="title" 
+                                   id="title"
+                                   class="form-control form-control-lg" 
+                                   placeholder="Enter an engaging title for your post" 
+                                   required
+                                   maxlength="200">
+                            <div class="form-text">Choose a catchy title that summarizes your post</div>
+                        </div>
+                        
+                        <!-- Content Field -->
+                        <div class="mb-4">
+                            <label for="content" class="form-label">
+                                📄 Content <span class="text-danger">*</span>
+                            </label>
+                            <textarea name="content" 
+                                      id="content"
+                                      class="form-control" 
+                                      rows="10" 
+                                      placeholder="Write your blog content here... Share your thoughts, experiences, or knowledge!"
+                                      required
+                                      style="resize: vertical; min-height: 200px;"></textarea>
+                            <div class="form-text">Express yourself! There's no limit to your creativity</div>
+                        </div>
+                        
+                        <!-- Author Field -->
+                        <div class="mb-5">
+                            <label for="author" class="form-label">
+                                👤 Author <span class="text-danger">*</span>
+                            </label>
+                            <input type="text" 
+                                   name="author" 
+                                   id="author"
+                                   class="form-control" 
+                                   placeholder="Your name or pen name" 
+                                   required
+                                   maxlength="100">
+                            <div class="form-text">How would you like to be credited for this post?</div>
+                        </div>
+                        
+                        <!-- Action Buttons -->
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-publish btn-lg text-white me-3">
+                                ✅ Publish Post
+                            </button>
+                            <a href="/" class="btn btn-secondary btn-lg">
+                                ⬅️ Cancel
+                            </a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Tips Section -->
+            <div class="card tips-card mt-4">
+                <div class="card-body">
+                    <h6 class="text-primary fw-bold mb-3">💡 Writing Tips:</h6>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <ul class="text-muted mb-0">
+                                <li>Write a compelling title that grabs attention</li>
+                                <li>Use clear paragraphs to organize your thoughts</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <ul class="text-muted mb-0">
+                                <li>Share personal experiences or insights</li>
+                                <li>Keep your content engaging and informative</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Footer -->
+    <footer class="py-4 text-center">
+        <div class="container">
+            <p class="mb-0">&copy; 2025 My Blog Platform. Built with Flask & MongoDB Atlas.</p>
+        </div>
+    </footer>
+</body>
+</html>
